@@ -264,9 +264,9 @@ Start Common Dashboard Filter CSS
   -ms-overflow-style: none; /* IE and Edge */
 }
 
-/* .Select__value-container:hover + .Select__indicators.Select__clear-indicator {
+.Select__value-container:hover + .Select__indicators.Select__clear-indicator {
   display: none !important;
-} */
+}
 
 .Select__value-container::-webkit-scrollbar {
   display: none; /* Chrome, Safari, and Edge */
@@ -279,6 +279,7 @@ Start Common Dashboard Filter CSS
 .Select__value-container:hover::-webkit-scrollbar {
   display: block; /* Chrome, Safari, and Edge */
 }
+
 
 .Select__clear-indicator {
   color: #999999 !important;
@@ -564,10 +565,18 @@ Start Common Dashboard Filter CSS
 
 /* custom css here */
 
+
 .dashboard-component-chart-holder:has(.filter_box) {
     top: 25px !important;
 }
 /* end custom */
+
+
+
+.grid-content > div:nth-child(3){
+  background: #fff !important;
+}
+
 
 /*.grid-content */
 /*> .dragdroppable-row:nth-child(3) */
@@ -576,136 +585,30 @@ Start Common Dashboard Filter CSS
 /*> .dashboard-component-chart-holder {*/
 /*    background: white!important;*/
 /*}*/
+.grid-content > div:nth-child(2) > span:nth-child(3) { 
+  background: #fff !important;
+}
 
+    .dragdroppable-row:nth-child(2) .dragdroppable-column:nth-child(1)
+    #resizable:nth-child(1)
+    .dashboard-component-chart-holder {
+    background-color: #D5ECF6 ;
+  }
 .grid-content {
-    gap: 24px !important;
-}
+    gap: 24px !important;}
 
-#table-content-47d64d08-8991-439d-9cce-c67db2477784 {
-  border-radius: 10px;
-}
-
-/* Styled table headers with larger font size */
-.table-condensed > thead > tr > th {
-  background-color: #3a5895;
-  border: #fff !important;
-  color: #fff !important;
-  font-size: 16px !important; /* Tăng kích thước font cho tiêu đề */
-  font-weight: 600 !important; /* Tăng độ đậm */
-  text-align: center !important;
-  vertical-align: middle !important;
-  padding: 12px 8px !important;
-}
-
-.table-condensed > thead > tr > th * {
-  color: #fff !important;
-  font-size: 16px !important;
-  font-weight: 600 !important;
-}
-
-/* Style cho cột STT - làm nhỏ lại */
-.table-condensed > thead > tr > th:first-child,
-.table-condensed > tbody > tr > td:first-child {
-  width: 60px !important; /* Giảm độ rộng cột STT */
-   min-width: 60px !important;
-  max-width: 60px !important;
-  text-align: center !important;
-}
-
-/* Căn giữa tất cả nội dung trong bảng */
-.table-condensed > tbody > tr > td {
-  text-align: center !important;
-  vertical-align: middle !important;
-  padding: 8px !important;
+.grid-column {
+    width: 90%;
+    position: relative;
+    height: 100%;
+    left: 30px;
+    top: 10px;
 }
 
 
-/* chỉnh text giữ nguyên còn lại các cột số căn ra giữa */
-.table-condensed > tbody > tr > td:nth-child(2) {
-  text-align: left !important;
-  vertical-align: middle !important;
-  padding: 8px !important;
-}
 
-
-.table-condensed > tbody > tr > td:nth-child(4) {
-  text-align: left !important;
-  vertical-align: middle !important;
-  padding: 8px !important;
-}
-/* 
-
-.table-condensed > tbody > tr > td:nth-child(3) {
-  text-align: left !important;
-  vertical-align: middle !important;
-  padding: 8px !important;
-} */
-
-/* .table-condensed > tbody > tr > td:nth-child(8) {
-  text-align: left !important;
-  vertical-align: middle !important;
-  padding: 8px !important;
-} 
-
-
-
-.table-condensed > tbody > tr  > td:nth-child(10) {
-  text-align: left !important;
-  vertical-align: middle !important;
-  padding: 8px !important;
-}  */
-
-/* Đặc biệt căn giữa cho cột STT */
-/* .table-condensed > tbody > tr > td:first-child {
-  text-align: center !important;
-  font-weight: 500 !important;
-} */
-
-.css-sketp1 .table-condensed > thead > tr > th {
-  color: #fff;
-  font-size: 16px !important;
-  font-weight: 600 !important;
-}
-
-.css-sketp1 .table-condensed > thead > tr > th * {
-  color: #fff;
-  font-size: 16px !important;
-  font-weight: 600 !important;
-}
-
-.chart-shadow
-  .dashboard-content
-  .dragdroppable-column
-  .resizable-container.no-children {
-  box-shadow: none;
-}
-
-.dashboard-component-chart-holder {
-  border-radius: 12px !important;
-  border: 0.5px solid #e0e0e0 !important;
-  padding: 0px;
-}
-
-.dragdroppable-row:nth-child(1)
-  .dashboard-component.dashboard-component-chart-holder.fade-out {
-  border: none !important;
-}
-
-.css-sketp1 .table-condensed > thead > tr > th {
-  border: 0.5px solid #fff !important;
-}
-
-.css-ixsry0 .table-condensed > thead > tr > th {
-  color: white;
-  vertical-align: middle;
-  text-align: center;
-  border-right: 1px solid #e4e6ef !important;
-  border-bottom: 1px solid #e4e6ef !important;
-  font-size: 16px !important; /* Tăng kích thước font */
-  font-weight: 600 !important; /* Tăng độ đậm */
-}
-
-.grid-content > div:last-child {
-display: none !important;
-} 
-
+.grid-content: :nth-child(3) .grid-row .dragdroppable-column:nth-child(1)
+    #resizable:nth-child(1)
+    .dashboard-component-chart-holder {
+    background-color: #D5ECF6 ;
+  }
