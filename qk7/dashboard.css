@@ -1,0 +1,402 @@
+.control-label{
+    width: 145px;
+    text-transform: capitalize;
+    font-size: 14px;
+}
+label[for="LABEL-org_name"]{
+  margin-left: 24px;
+}
+
+#right-container
+{
+    background-image: url(http://cddh.qk7.bqp/report_api/files/public/1750155566832/background_189.png);
+    background-position: center;
+    background-size: cover;
+    background-repeat: repeat;
+}
+
+/*-----------*/
+
+.ant-tabs-content-holder{
+    padding-top: 8px;
+}
+.css-1688bzb .ant-tabs-content-holder,
+.ant-layout,
+.grid-container,
+.tab-content,
+.css-1tapa4x{
+  background-color: transparent;
+}
+/*--------------------------------*/
+/*-breadcrumnbs and header css*/
+#GRID_ID-pane-0 > div > div > div:nth-child(1) > div > div{
+  margin-right: 0;
+  align-items: center;
+  margin-bottom: 0;
+  margin-top: 0;
+  justify-content: space-between;
+}
+
+#GRID_ID-pane-0 > div > div > div:nth-child(1) > div > div > div:nth-child(2) > div,
+#GRID_ID-pane-0 > div > div > div:nth-child(1) > div > div > div:nth-child(1) > div{
+  border: none;
+}
+#GRID_ID-pane-0 > div > div > div:nth-child(1) > div > div{
+  margin-left: 0;
+  margin-bottom: 0;
+  margin-top: 0;
+}
+
+.grid-content > div:not(:last-child):not(:only-child):not(.empty-droptarget) {
+    margin-bottom: 0px !important;
+}
+#GRID_ID-pane-0 > div > div > div:nth-child(1) > div >
+div > div:nth-child(2) > div{
+  margin-left: -22px;
+}
+#GRID_ID-pane-0 > div > div > div:nth-child(1) >
+div > div > div:nth-child(2) > #resizable > div > div > div > div{
+  margin-top: 12px;
+}
+/*chiều cao bộ lọc*/
+div#dragdroppable-chart-ojncaf4cfn > div,
+div#dragdroppable-chart-nzihrvuq4y > div,
+div#dragdroppable-column-wqu6qi6_8k > div,
+div#dragdroppable-chart-57teg-vwmr > div{
+  height: 60px !important;
+}
+
+.with-popover-menu {
+    position: relative;
+    outline: none;
+    height: 100%;
+}
+
+.grid-row {
+    position: relative;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    align-items: flex-start;
+    width: 100%;
+    height: fit-content;
+}
+
+.background--transparent {
+    background-color: transparent;
+}
+
+.breadcrumb-trungnq {
+  list-style-type: none;
+  padding: 10px 0 0 12px;
+  margin: 0;
+}
+
+.breadcrumb-trungnq li {
+  display: inline;
+  font-size: 14px;
+}
+
+.breadcrumb-trungnq li:not(:last-child)::after {
+  content: '/';
+  margin: 0 5px;
+}
+
+.breadcrumb-trungnq li:last-child {
+  font-weight: bold;
+}
+
+.breadcrumb-trungnq li,
+.breadcrumb-trungnq a {
+  color: #0c3818;
+  text-decoration: none;
+}
+#MARKDOWN-f78_lMD-XS > div > div > div{
+  border: none;
+}
+/*=================================*/
+*{
+ font-family: "Hanken Grotesk";
+ /*font-family: "Inter, Helvetica, Arial" !important;*/
+}
+
+.chart-shadow .dashboard-content .dragdroppable-column .resizable-container.no-children{
+  box-shadow: none;
+}
+
+#chart-id-192 > div > div > div > label {
+  white-space: nowrap;
+}
+
+#chart-id-192 > div > div > div > div > div > div {
+  width: 15%;
+}
+
+.header-title > span > span[title*="notuse"] {
+  display: none;
+}
+.big-header {
+    font-size: 30px;
+    font-weight: 600;
+    color: #124824;
+    padding-top: 16px;
+}
+
+.header-medium {
+    font-size: 20px;
+}
+.dashboard-component-header{
+    width: 100%;
+    font-weight: 600;
+    padding: 12px;
+    color: #255e35;
+    text-transform: uppercase;
+    text-align: center;
+}
+
+.ant-tabs-content{
+  overflow-x: auto;
+  padding: 0 0 16px 0;
+}
+
+
+.dashboard-component.dashboard-component-chart-holder {
+    border: 1px solid #C1D15C;
+    border-radius: 12px;
+}
+.grid-row{
+    /*margin: 0 0 0 12px;*/
+}
+.dashboard-component-tabs-content{
+  margin-left: 12px;
+}
+.dashboard-grid>.grid-content>div .resizable-container.no-children .dashboard-component-chart-holder {
+    box-shadow: none;
+    border-radius: 12px;
+}
+.dashboard .chart-header {
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 20px;
+    margin-bottom: 4px;
+    display: flex;
+    max-width: 100%;
+    text-align: center;
+    text-transform: uppercase;
+    color: #0c3818;
+}
+.dashboard .chart-header > .header-title{
+    overflow: unset;
+    white-space: pre-wrap;
+}
+
+
+
+
+#GRID_ID-pane-0 > div > div > div:nth-child(2) > div > div 
+> div:nth-child(2) {
+ margin-left: -32px;
+}
+#GRID_ID-pane-0 > div > div > div:nth-child(2) > div > div 
+> div:nth-child(3) {
+ margin-right: 12px;
+}
+
+#GRID_ID-pane-0 > div > div > div:nth-child(2) > div > div {
+  background-color: #124824 !important;
+  margin: 0;
+  padding-left: 12px !important;
+}
+#MARKDOWN-8RPlqfA7YJ > div > div > #resizable > div > span {
+  color:white;
+}
+
+.css-mf5a2y .dragdroppable-row{
+  border-radius: 12px;
+}
+.css-1ung09f.horizontal-style .m-b-5.filter-container label.control-label {
+    display: block;
+    float: left;
+    line-height: 20px;
+    width: 42%;
+}
+.filter-container{
+  flex-wrap: nowrap;
+}
+.filter-container label {
+    /*margin: 0 8px;*/
+    font-weight: 600;
+    font-size: 13px;
+}
+
+
+#GRID_ID-pane-0 > div > div > div:nth-child(2) > div > div{
+    justify-content: space-between;
+    align-items: center;
+    /*gap: 85px;*/
+    height: 78px;
+}
+
+
+.css-1688bzb.ant-tabs-card > .ant-tabs-nav .ant-tabs-tab{
+  margin: 0 8px;
+   font-weight: 600;
+}
+
+.ant-tabs-tab.ant-tabs-tab-active > div > div >div > span{
+  color: #355e3b;
+}
+.css-1688bzb .ant-tabs-tab-btn{
+  text-transform: uppercase;
+}
+.css-1688bzb .ant-tabs-ink-bar {
+  background-color: rgb(12 56 24);
+}
+
+/*chiều cao iframe*/
+#TABS-eBCxp3SJyf-panel-TAB-1KKEb6bSZ8 > div > div > div > div > div{
+  height: calc(-124px + 100vh) !important;
+}
+#MARKDOWN-N9j9qiDFQQ > div > div > #resizable > iframe {
+  height: 85vh;
+}
+#MARKDOWN-N9j9qiDFQQ > div > div > div{
+  border: none;
+  height: calc(-124px + 100vh) !important;
+}
+
+
+#MARKDOWN-8RPlqfA7YJ > div > div > #resizable{
+  border: none;
+}
+
+
+/*---------------------------------------------*/
+#TABS-eBCxp3SJyf > div.ant-tabs-content-holder > div {
+overflow: hidden !important;
+}
+
+#TABS-eBCxp3SJyf-panel-TAB-IJL9TVZqM > div > div:nth-child(1) > div > div > div > div,
+#TABS-eBCxp3SJyf-panel-TAB-umBxwLb2o > div > div:nth-child(1) > div > div > div > div{
+    border: none;
+    height: 42px !important;
+}
+
+
+#TABS-eBCxp3SJyf-panel-TAB-1KKEb6bSZ8 > div > div > div > div{
+  margin-left: 0;
+}
+/*thu nhỏ chart cuối */
+
+.grid-row > .chart_echarts_advance:last-child > div {
+    width: calc(100% - 12px) !important;
+}
+/*.grid-column > .chart_echarts_advance:last-child > div {*/
+/*    width: calc(100% - 12px) !important;*/
+/*}*/
+/*tổng quan*/
+#dragdroppable-chart-aovjnotbme > div{
+  width: calc(100% - 12px) !important;
+}
+/*kế hoạch tổng hợp*/
+div#dragdroppable-chart-bxciayzauq > div,
+div#dragdroppable-chart-_odsr8mmh9 > div,
+div#dragdroppable-chart-wyzmyfv8ap > div,
+div#dragdroppable-chart-rthbo9irqp > div,
+div#dragdroppable-chart-bgsgm9tfqr > div,
+div#dragdroppable-chart-hlbwyor6i- > div,
+#dragdroppable-chart-0qtm79zh8x > div,
+#dragdroppable-chart-am1aq2z431 > div,
+#dragdroppable-chart-gnnibtdzwr > div,
+#dragdroppable-chart-za5ip_3aib > div,
+#dragdroppable-chart-hhszfxox_q > div,
+#dragdroppable-chart-oazrqiln49 > div{
+  width: calc(100% - 12px) !important;
+}
+
+
+/* -----------------------css chung cho nhiều dashboard */
+.dashboard .chart-header .dropdown-menu li, .dashboard .dashboard-header .dropdown-menu li{
+  text-transform: capitalize;
+}
+
+.css-6cz8mi.ant-menu-item:hover{
+  color: #15c745;
+}
+/* icon 3 chấm ở góc biểu đồ */
+.css-8ctgse{
+  padding: 8px 8px 0 0
+}
+/* icon nhỏ ở góc biểu đồ */
+.css-7o26kx, .css-p0c923.btn-primary, .css-7o26kx.filters-inactive {
+    background-color: #355e3b;
+}
+.css-7o26kx:hover{
+  background-color: #2baf2b;
+}
+.grid-content .dragdroppable-column:hover .header-controls{
+  top: 3px;
+}
+.ant-modal-body > iframe{
+  height: 65vh !important;
+}
+.modal-iframe .ant-modal-content{
+  width: 1440px;
+  margin: 200px auto;
+  
+}
+/*--An--*/
+.css-mf5a2y .grid-row > :not(:only-child):not(:last-child):not(.hover-menu) {
+    margin-right: 3px !important;
+}
+
+/*== Dân Vận ==*/
+/*=row 2=*/
+#dragdroppable-row-hmbxovf4mh > div > div > div > #resizable {
+    height: 58px !important;
+    width: 49.4vw !important;
+}
+
+#dragdroppable-row-hmbxovf4mh>div>div>div>#resizable > div > div {
+background-color: #fff;
+    border-radius: 12px;
+}
+/*=row 3=*/
+#dragdroppable-row-vet1s9epun > div > div > div > #resizable > div > div {
+background-color: #fff;
+border-radius: 12px;
+}
+
+#dragdroppable-row-vet1s9epun > div > div > div > #resizable {
+    height: 58px !important;
+    width: 49.4vw !important;
+} 
+
+#dragdroppable-column-r40zsoove8 > #resizeable {
+width: 49.5vw !important;
+}
+
+
+
+
+/*bảo vệ an ninh*/
+
+#dragdroppable-column-mtrk_qh666 >div{
+border: none !important;
+}
+#dragdroppable-column-jpipvdfrke >div{
+    background: #fff;
+}
+#dragdroppable-header-lkl2n9uh9q >div>div>div{
+      display: flex;
+    justify-content: flex-start;
+}
+
+.grid-row.grid-row--empty{
+  display: none;
+}
+div#dragdroppable-row-wcwec8xaup{
+  margin-bottom: 0;
+}
+
+/*-----------------------*/
