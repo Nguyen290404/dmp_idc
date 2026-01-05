@@ -59,3 +59,6 @@ SELECT
     ROUND(AVG(tt3), 2) AS so_luy_ke
 FROM raw_data
 GROUP BY 1,2,3,4
+
+
+------HuyDX
