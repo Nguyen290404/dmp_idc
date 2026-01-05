@@ -1,0 +1,687 @@
+/*
+    reset css
+    Remove all the styles of the "User-Agent-Stylesheet", except for the 'display' property
+    - The "symbol *" part is to solve Firefox SVG sprite bug
+    - The "html" element is excluded, otherwise a bug in Chrome breaks the CSS hyphens property (https://github.com/elad2412/the-new-css-reset/issues/36)
+ */
+
+*:where(
+    :not(html, iframe, canvas, img, svg, video, audio):not(svg *, symbol *)
+  ) {
+  all: unset;
+  display: revert;
+}
+
+/* Preferred box-sizing value */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+/* Fix mobile Safari increase font-size on landscape mode */
+html {
+  -moz-text-size-adjust: none;
+  -webkit-text-size-adjust: none;
+  text-size-adjust: none;
+}
+
+/* Reapply the pointer cursor for anchor tags */
+a,
+button {
+  cursor: revert;
+}
+
+/* Remove list styles (bullets/numbers) */
+ol,
+ul,
+menu,
+summary {
+  list-style: none;
+}
+
+/* Firefox: solve issue where nested ordered lists continue numbering from parent (https://bugzilla.mozilla.org/show_bug.cgi?id=1881517) */
+ol {
+  counter-reset: revert;
+}
+
+/* For images to not be able to exceed their container */
+img {
+  max-inline-size: 100%;
+  max-block-size: 100%;
+}
+
+/* removes spacing between cells in tables */
+table {
+  border-collapse: collapse;
+}
+
+/* Safari - solving issue when using user-select:none on the <body> text input doesn't working */
+input,
+textarea {
+  -webkit-user-select: auto;
+}
+
+/* revert the 'white-space' property for textarea elements on Safari */
+textarea {
+  white-space: revert;
+}
+
+/* minimum style to allow to style meter element */
+meter {
+  -webkit-appearance: revert;
+  appearance: revert;
+}
+
+/* preformatted text - use only for this feature */
+:where(pre) {
+  all: revert;
+  box-sizing: border-box;
+}
+
+/* reset default text opacity of input placeholder */
+::placeholder {
+  color: unset;
+}
+
+/* fix the feature of 'hidden' attribute.
+display:revert; revert to element instead of attribute */
+:where([hidden]) {
+  display: none;
+}
+
+/* revert for bug in Chromium browsers
+- fix for the content editable attribute will work properly.
+- webkit-user-select: auto; added for Safari in case of using user-select:none on wrapper element*/
+:where([contenteditable]:not([contenteditable="false"])) {
+  -moz-user-modify: read-write;
+  -webkit-user-modify: read-write;
+  overflow-wrap: break-word;
+  -webkit-line-break: after-white-space;
+  -webkit-user-select: auto;
+}
+
+/* apply back the draggable feature - exist only in Chromium and Safari */
+:where([draggable="true"]) {
+  -webkit-user-drag: element;
+}
+
+/* Revert Modal native behavior */
+:where(dialog:modal) {
+  all: revert;
+  box-sizing: border-box;
+}
+
+/* Remove details summary webkit styles */
+::-webkit-details-marker {
+  display: none;
+}
+
+/* Reset margin, padding */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+/*
+Start Common CSS layout
+*/
+.grid-container {
+  background: #f7f8fa !important;
+}
+
+.bct__dash-title {
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 27px;
+  letter-spacing: 0%;
+  padding: 14px 0 !important;
+  margin-top: 24px !important;
+}
+
+.header-title {
+  display: none !important;
+}
+
+.chart-shadow
+  .dashboard-content
+  .dragdroppable-column
+  .resizable-container.no-children {
+  border: none !important;
+  box-shadow: none !important;
+  padding: 0 !important;
+}
+
+* .grid-contents {
+  font-family: "Roboto";
+}
+
+.grid-content {
+  background: #f7f8fa !important;
+}
+
+.dragdroppable-row {
+  margin-bottom: 24px !important;
+}
+.dragdroppable-column {
+  margin-right: 4px !important;
+}
+
+/*
+End Common CSS layout
+*/
+
+/* 
+Start Common Dashboard Filter CSS
+*/
+.filter_box .horizontal-style .row {
+  display: flex !important;
+  flex-direction: row !important;
+  gap: 24px !important;
+  flex-wrap: wrap !important;
+  justify-content: start !important;
+  align-items: center !important;
+  padding: 0 !important;
+  width: 100% !important;
+}
+
+.filter_box .horizontal-style .row::before {
+  display: none !important;
+}
+
+.filter-container {
+  border: 0 !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  display: flex !important;
+  gap: 8px !important;
+  flex-direction: column !important;
+  justify-self: center !important;
+  align-items: start !important;
+}
+
+.filter-container > div {
+  margin: 0 !important;
+}
+
+.filter-container > div > input:focus {
+  border: solid 1px #333 !important;
+  outline: none !important;
+}
+
+.ant-picker-focused {
+  outline: none !important;
+  box-shadow: none !important;
+  border-color: #333 !important;
+}
+
+.filter-container > div > input {
+  box-sizing: border-box;
+  margin: 0 !important;
+  width: 100% !important;
+  height: 56px !important;
+  padding: 12px 8px !important;
+}
+
+.filter-container > div > input::placeholder {
+  font-size: 16px !important;
+  font-weight: 400 !important;
+  line-height: 18px !important;
+  text-align: left !important;
+  text-decoration-skip-ink: none;
+  color: #999999 !important;
+}
+
+.Select__control,
+.ant-picker {
+  height: 56px !important;
+  border-radius: 4px !important;
+}
+
+.ant-picker > .ant-picker-input > input {
+  width: 90px !important;
+}
+
+.ant-picker > .ant-picker-input > input::placeholder {
+  color: #999999 !important;
+}
+
+.Select__menu-list * {
+  line-height: 32px !important;
+}
+
+.Select__value-container {
+  display: flex;
+  height: 38px !important;
+  overflow-y: scroll !important;
+  overflow-x: hidden !important;
+  scrollbar-width: none; /* Firefox */
+  -ms-overflow-style: none; /* IE and Edge */
+}
+
+/* .Select__value-container:hover + .Select__indicators.Select__clear-indicator {
+  display: none !important;
+} */
+
+.Select__value-container::-webkit-scrollbar {
+  display: none; /* Chrome, Safari, and Edge */
+}
+
+.Select__indicator.Select__clear-indicator{
+  display: none !important;
+}
+
+.Select__value-container:hover::-webkit-scrollbar {
+  display: block; /* Chrome, Safari, and Edge */
+}
+
+.Select__clear-indicator {
+  color: #999999 !important;
+  font-size: 24px !important;
+  padding: 0 !important;
+  position: absolute;
+  right: 22px;
+  top: 15px;
+}
+
+.chart_filter_box .horizontal-style .btn-primary:first-of-type {
+  height: 56px !important;
+  background-color: #3a5895 !important;
+  font-size: 16px !important;
+  font-weight: 500 !important;
+  line-height: 16px !important;
+  text-align: center !important;
+  border-radius: 4px !important;
+  position: relative !important;
+  color: transparent !important;
+  position: relative !important;
+  text-indent: -9999px;
+  line-height: 0;
+  width: 104px !important;
+  align-self: end !important;
+  margin-top: 0px !important;
+}
+
+.chart_filter_box .horizontal-style .btn-primary:first-of-type::before {
+  content: url(data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTYiIGhlaWdodD0iMTYiIHZpZXdCb3g9IjAgMCAxNiAxNiIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPHBhdGggZD0iTTEwLjMzMzMgOS4zMzMzM0g5LjgwNjY3TDkuNjIgOS4xNTMzM0MxMC4yNzMzIDguMzkzMzMgMTAuNjY2NyA3LjQwNjY3IDEwLjY2NjcgNi4zMzMzM0MxMC42NjY3IDMuOTQgOC43MjY2NyAyIDYuMzMzMzMgMkMzLjk0IDIgMiAzLjk0IDIgNi4zMzMzM0MyIDguNzI2NjcgMy45NCAxMC42NjY3IDYuMzMzMzMgMTAuNjY2N0M3LjQwNjY3IDEwLjY2NjcgOC4zOTMzMyAxMC4yNzMzIDkuMTUzMzMgOS42Mkw5LjMzMzMzIDkuODA2NjdWMTAuMzMzM0wxMi42NjY3IDEzLjY2TDEzLjY2IDEyLjY2NjdMMTAuMzMzMyA5LjMzMzMzWk02LjMzMzMzIDkuMzMzMzNDNC42NzMzMyA5LjMzMzMzIDMuMzMzMzMgNy45OTMzMyAzLjMzMzMzIDYuMzMzMzNDMy4zMzMzMyA0LjY3MzMzIDQuNjczMzMgMy4zMzMzMyA2LjMzMzMzIDMuMzMzMzNDNy45OTMzMyAzLjMzMzMzIDkuMzMzMzMgNC42NzMzMyA5LjMzMzMzIDYuMzMzMzNDOS4zMzMzMyA3Ljk5MzMzIDcuOTkzMzMgOS4zMzMzMyA2LjMzMzMzIDkuMzMzMzNaIiBmaWxsPSJ3aGl0ZSIvPgo8L3N2Zz4K) !important;
+  position: absolute !important;
+  left: 8px;
+  text-indent: 0;
+  color: #ffffff;
+  text-transform: none !important;
+}
+
+.chart_filter_box .horizontal-style .btn-primary:first-of-type::after {
+  content: "Tìm kiếm";
+  position: absolute !important;
+  left: 30px;
+  text-indent: 0;
+  color: #ffffff;
+  text-transform: none !important;
+  font-size: 16px !important;
+  font-weight: 500 !important;
+  line-height: 16px !important;
+}
+
+.chart_filter_box .horizontal-style .btn-primary:last-of-type {
+  align-self: end;
+  margin: 0;
+  height: 56px;
+  width: 56px;
+  border: solid #3a5895 1px !important;
+  box-sizing: border-box;
+  background: #fff;
+}
+
+.chart_filter_box .horizontal-style .fa-sliders {
+  color: #3a5895 !important;
+}
+
+.chart_filter_box .horizontal-style .fa {
+  transition: all 0.3s ease-in-out !important;
+}
+
+.chart_filter_box .horizontal-style .fa-caret-up,
+.chart_filter_box .horizontal-style .fa-caret-down {
+  height: 24px !important;
+  width: 24px !important;
+  font-size: 16px !important;
+  font-weight: 500 !important;
+  line-height: 16px !important;
+  text-align: center !important;
+  position: relative !important;
+  color: transparent !important;
+  text-indent: -9999px;
+  line-height: 0;
+}
+
+.chart_filter_box .horizontal-style .fa-caret-down::before {
+  content: url(data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMjQiIGhlaWdodD0iMjQiIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPHBhdGggZD0iTTcgOUwxMiAxNEwxNyA5IiBzdHJva2U9IiM5OTk5OTkiIHN0cm9rZS13aWR0aD0iMS41IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz4KPC9zdmc+Cg==) !important;
+  position: absolute !important;
+  text-indent: 0;
+  left: 0;
+  text-transform: none !important;
+}
+.chart_filter_box .horizontal-style .fa-caret-up::before {
+  content: url(data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMjQiIGhlaWdodD0iMjQiIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPHBhdGggZD0iTTcgOUwxMiAxNEwxNyA5IiBzdHJva2U9IiM5OTk5OTkiIHN0cm9rZS13aWR0aD0iMS41IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz4KPC9zdmc+Cg==) !important;
+  position: absolute !important;
+  transform: rotate(180deg);
+  text-indent: 0;
+  left: 0;
+  top: -4px;
+  text-transform: none !important;
+}
+
+.row-filter-minmax {
+  gap: 6px !important;
+}
+
+.row-filter-minmax > .Select__value-container {
+  overflow: hidden !important;
+}
+
+.dashboard-component-chart-holder:not(.filter_box) {
+  border: 0.5px solid #e0e0e0 !important;
+  border-radius: 8px !important;
+  padding-left: 16px !important;
+  padding-right: 20px !important;
+  padding-top: 8px !important;
+}
+.dashboard-component-chart-holder:has(.filter_box) {
+  background: #f7f8fa !important;
+  border: none !important;
+  padding-left: 0px !important;
+  padding-right: 0px !important;
+  padding-top: 0px !important;
+  align-content: center;
+  justify-content: center;
+}
+
+.bct__divider {
+  background: #cbd0d7 !important;
+  width: 1px;
+  height: 100%;
+}
+
+.bct__dash-chart--title {
+  font-weight: 500;
+  font-size: 20px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  text-align: center;
+  vertical-align: middle;
+}
+
+.resizable-container.no-children:has(.echarts_advance) {
+  width: calc(100% - 8px) !important;
+}
+
+.dashboard .chart-header > .header-controls {
+  top: 8px !important;
+  right: 12px !important;
+  z-index: 1000;
+}
+
+.filter-container .control-label,
+.chart_filter_box .header-controls {
+  display: none !important;
+}
+
+/* Responsive layout */
+
+@media screen and (max-width: 1280px) {
+  .resizable-container.no-children:has(.echarts_advance) {
+    padding: 0 !important;
+  }
+  .grid-row {
+    flex-direction: column !important;
+    gap: 24px !important;
+  }
+  .grid-row:has(.chart_filter_box) {
+    flex-direction: row !important;
+  }
+  .grid-row .dragdroppable-column {
+    width: 100% !important;
+  }
+  .resizable-container.no-children:has(.echarts_advance) {
+    width: 100% !important;
+  }
+  /* clear filterbox */
+  .filter-container > div {
+    margin-right: 0 !important;
+  }
+
+  .dashboard .chart-header .header-controls {
+    display: flex;
+  }
+
+  #GRID_ID-pane-0 > div > div > div:nth-child(2) > div > div {
+    height: auto !important;
+  }
+
+  .filter-container > div .Select {
+    min-width: unset;
+  }
+
+  .chart_filter_box .chart-header {
+    margin: 0 !important;
+  }
+
+  .grid-content > div:nth-child(2) > div > div > div > div {
+    box-sizing: border-box;
+    width: calc(50vw) !important;
+    margin-right: 0 !important;
+    padding-inline: 8px;
+    border-radius: 0;
+    position: sticky;
+    top: 0;
+    z-index: 999;
+    min-width: unset !important;
+    margin-bottom: 0 !important;
+    padding-bottom: 15px;
+    height: auto !important;
+  }
+
+  .grid-content > div:nth-child(2) > div > div > div:nth-child(1) > div {
+    left: 0;
+    right: 50%;
+  }
+
+  .grid-content > div:nth-child(2) > div > div > div:nth-child(2) > div {
+    right: 0;
+    left: 50%;
+  }
+
+  .grid-content > div:nth-child(2) > div > div > div > div > div {
+    top: 0;
+  }
+
+  .ant-tabs-tabpane .dashboard-chart {
+    position: static;
+  }
+
+  .resizable-container.no-children:has(a) {
+    height: auto !important;
+  }
+
+  /* Display the chart in 1 column, resize it */
+
+  .resizable-container,
+  .ant-tabs-tabpane .grid-row:not(.chart_filter_box) > * {
+    width: 100% !important;
+    min-width: 100%;
+  }
+
+  div:has(> canvas) {
+    margin: auto !important;
+  }
+
+  .ant-tabs-tabpane .grid-row {
+    flex-wrap: wrap !important;
+  }
+}
+
+@media only screen and (max-width: 800px) {
+  .filter-min {
+    height: 52px !important;
+    overflow: visible !important;
+  }
+
+  .width-filter-fixed-haveMenu {
+    width: 100% !important;
+  }
+
+  .grid-row:has(.chart_filter_box) {
+    display: flex !important;
+  }
+
+  .dashboard-component-tabs-content {
+    height: 100%;
+  }
+}
+
+/* End Responsive */
+.filter-container:first-of-type {
+  width: 98% !important;
+}
+
+.dragdroppable-row .chart_filter_box:first-child .collapse-filter {
+  box-sizing: border-box;
+  width: calc(100% - 22px);
+  /* border-right: solid 1px #cbd0d7; */
+  border-right: none;
+  height: 56px !important;
+  justify-content: center;
+  align-items: center;
+  align-self: center;
+  margin-right: 16px !important;
+}
+
+/* custom css here */
+
+.dashboard-component-chart-holder:has(.filter_box) {
+    top: 25px !important;
+}
+/* end custom */
+
+/*.grid-content */
+/*> .dragdroppable-row:nth-child(3) */
+/*> .dragdroppable-column:first-child */
+/*> .resizable-container*/
+/*> .dashboard-component-chart-holder {*/
+/*    background: white!important;*/
+/*}*/
+
+.grid-content {
+    gap: 24px !important;
+}
+
+#table-content-47d64d08-8991-439d-9cce-c67db2477784 {
+  border-radius: 10px;
+}
+
+/* Styled table headers with larger font size */
+.table-condensed > thead > tr > th {
+  background-color: #3a5895;
+  border: 1px solid #fff !important;
+  color: #fff !important;
+  font-size: 16px !important; /* Tăng kích thước font cho tiêu đề */
+  font-weight: 600 !important; /* Tăng độ đậm */
+  text-align: center !important;
+  vertical-align: middle !important;
+  padding: 12px 8px !important;
+}
+
+.table-condensed > thead > tr > th * {
+  color: #fff !important;
+  font-size: 16px !important;
+  font-weight: 600 !important;
+}
+
+/* Style cho cột STT - làm nhỏ lại */
+ .table-condensed > thead > tr > th:first-child,
+.table-condensed > tbody > tr > td:first-child {
+  width: 500px !important; /* Giảm độ rộng cột STT */
+  min-width: 100px !important;
+  max-width: 100px !important;
+  text-align: left !important;
+} 
+
+/* Căn giữa tất cả nội dung trong bảng */
+.table-condensed > tbody > tr > td {
+  text-align: center !important;
+  vertical-align: middle !important;
+  padding: 8px !important;
+}
+
+
+/* chỉnh text giữ nguyên còn lại các cột số căn ra giữa */
+.table-condensed > tbody > tr > td:nth-child(2) {
+  text-align: left !important;
+  vertical-align  : middle !important;
+  padding: 8px !important;
+} 
+/* .table-condensed > tbody > tr > td:nth-child(1) {
+  text-align: left !important;
+  vertical-align  : middle !important;
+  padding: 8px !important;
+}  */
+
+/* Đặc biệt căn giữa cho cột STT */
+/* .table-condensed > tbody > tr > td:first-child {
+  text-align: center !important;
+  font-weight: 500 !important;
+} */
+
+.css-sketp1 .table-condensed > thead > tr > th {
+  color: #fff;
+  font-size: 16px !important;
+  font-weight: 600 !important;
+}
+
+.css-sketp1 .table-condensed > thead > tr > th * {
+  color: #fff;
+  font-size: 16px !important;
+  font-weight: 600 !important;
+}
+
+.chart-shadow
+  .dashboard-content
+  .dragdroppable-column
+  .resizable-container.no-children {
+  box-shadow: none;
+}
+
+.dashboard-component-chart-holder {
+  border-radius: 12px !important;
+  border: 0.5px solid #e0e0e0 !important;
+  padding: 0px;
+}
+
+.dragdroppable-row:nth-child(1)
+  .dashboard-component.dashboard-component-chart-holder.fade-out {
+  border: none !important;
+}
+
+.css-sketp1 .table-condensed > thead > tr > th {
+  border: 0.5px solid #fff !important;
+}
+
+.css-ixsry0 .table-condensed > thead > tr > th {
+  color: white;
+  vertical-align: middle;
+  text-align: center;
+  border-right: 1px solid #e4e6ef !important;
+  border-bottom: 1px solid #e4e6ef !important;
+  font-size: 10px !important; /* Tăng kích thước font */
+  font-weight: 600 !important; /* Tăng độ đậm */
+}
+
+ .grid-content > div:last-child {
+display: none !important;
+}  

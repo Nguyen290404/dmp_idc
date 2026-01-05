@@ -1,0 +1,1 @@
+<tr><td><a  target="_blank" href="https://datastudioktxh.tphcm.gov.vn/superset/dashboard/1802/?&standalone=true&disable_header=true&id={item.id}&name_rpl={item.phuong_xa}">{item.button}</a></td></tr>

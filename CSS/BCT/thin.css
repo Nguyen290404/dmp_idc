@@ -1,0 +1,35 @@
+.Select_value-container:hover + .Selectindicators.Select_clear-indicator {
+  display: none !important;
+}
+
+.Select__value-container::-webkit-scrollbar {
+  display: none; /* Chrome, Safari, and Edge */
+}
+
+.Select__indicator.Select__clear-indicator{
+  display: none !important;
+}
+
+.Select__value-container:hover::-webkit-scrollbar {
+  display: block; /* Chrome, Safari, and Edge */
+}
+
+
+
+/* thin cũ */
+
+.Select__value-container:hover + .Select__indicators .Select__clear-indicator {
+  display: none !important;
+}
+
+.Select__value-container::-webkit-scrollbar {
+  display: none; /* Chrome, Safari, and Edge */
+}
+
+.Select__value-container:hover {
+  scrollbar-width: thin; /* Firefox */
+}
+
+.Select__value-container:hover::-webkit-scrollbar {
+  display: block; /* Chrome, Safari, and Edge */
+}
