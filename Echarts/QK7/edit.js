@@ -1,3 +1,4 @@
+// phân quyền tab
 const str = localStorage.getItem("userDetails");
 if (str) {
   const obj = JSON.parse(str);
@@ -44,4 +45,4 @@ if (str) {
     tabs.forEach((t, i) => t.style.display = i === tabs.length - 1 ? "" : "none");
     lastTab.click(); // ← Đây là chìa khóa!
   }
-}
+} 
