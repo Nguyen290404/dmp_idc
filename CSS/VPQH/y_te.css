@@ -1,0 +1,343 @@
+/*=== chỉnh mất tên của chart === */
+#dragdroppable-row-4nrfbzwdpm .header-title {
+  display: none !important;
+}
+
+/*css cho vùng (dữ liệu năm 2025 là số ước thực hiện)*/
+.dragdroppable-markdown-y2ujepcksw {
+    position: relative;
+}
+
+#dragdroppable-markdown-mcnbqd7zuh p {
+    position: absolute;
+    right: 10px;          /* sát phải, cách 10px */
+    top: 80%;             /* mốc giữa thẻ cha */
+    transform: translateY(-10%); /* căn giữa theo chiều dọc */
+
+    margin: 0;
+    font-family: 'Roboto', sans-serif;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 19px;
+    letter-spacing: 0;
+    color: rgba(93, 99, 111, 1);
+}
+
+/* === css cho dòng dưới filter ===*/
+
+#MARKDOWN-rWJ3JWC5qe .second-row {
+    margin: 0;
+    font-family: Roboto, sans-serif;
+    font-size: 14px;              /* chữ nhỏ */
+    font-weight: 400;
+    line-height: 22px;
+    color: rgba(167, 103, 0, 1);  /* nâu nhạt */
+}
+#MARKDOWN-rWJ3JWC5qe .first-row {
+    content: "Dân số";
+    display: block;
+
+    font-family: Roboto, sans-serif;
+    font-size: 20px;              /* chữ to */
+    font-weight: 700;             /* đậm */
+    line-height: 26px;
+    color: rgba(103, 49, 15, 1);  /* nâu đậm */
+}
+
+
+/* === css cho dòng dưới filter ===*/
+#chart-id-695 {
+    background-color: transparent !important;
+    background: none !important;
+}
+
+#MARKDOWN-rWJ3JWC5qe .second-row {
+    margin: 0;
+    font-family: Roboto, sans-serif;
+    font-size: 14px;              /* chữ nhỏ */
+    font-weight: 400;
+    line-height: 22px;
+    color: rgba(167, 103, 0, 1);  /* nâu nhạt */
+}
+#MARKDOWN-rWJ3JWC5qe .first-row {
+    content: "Dân số";
+    display: block;
+
+    font-family: Roboto, sans-serif;
+    font-size: 20px;              /* chữ to */
+    font-weight: 700;             /* đậm */
+    line-height: 26px;
+    color: rgba(103, 49, 15, 1);  /* nâu đậm */
+}
+
+/*chỉnh css filter*/
+/*Start Common Dashboard Filter CSS*/
+/**/
+.filter_box .horizontal-style .row {
+  display: flex !important;
+  flex-direction: row !important;
+  gap: 24px !important;
+  flex-wrap: wrap !important;
+  justify-content: start !important;
+  align-items: center !important;
+  padding: 0 !important;
+  width: 100% !important;
+}
+
+.filter_box .horizontal-style .row::before {
+  display: none !important;
+}
+
+.filter-container {
+  border: 0 !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  display: flex !important;
+  gap: 8px !important;
+  flex-direction: row !important;
+  justify-self: center !important;
+  align-items: center !important;
+}
+
+.filter-container > div {
+  margin: 0 !important;
+}
+
+.filter-container > div > input:focus {
+  border: solid 1px #333 !important;
+  outline: none !important;
+}
+
+.ant-picker-focused {
+  outline: none !important;
+  box-shadow: none !important;
+  border-color: #333 !important;
+}
+
+.filter-container > div > input {
+  box-sizing: border-box;
+  margin: 0 !important;
+  width: 100% !important;
+  height: 56px !important;
+  padding: 12px 8px !important;
+}
+
+.filter-container > div > input::placeholder {
+  font-size: 16px !important;
+  font-weight: 400 !important;
+  line-height: 18px !important;
+  text-align: left !important;
+  text-decoration-skip-ink: none;
+  color: #999999 !important;
+}
+
+.Select__control,
+.ant-picker {
+  height: 56px !important;
+  border-radius: 14px !important;
+}
+
+.ant-picker > .ant-picker-input > input {
+  width: 90px !important;
+}
+
+.ant-picker > .ant-picker-input > input::placeholder {
+  color: #999999 !important;
+}
+
+.Select__menu-list * {
+  line-height: 32px !important;
+}
+
+.Select__value-container {
+  display: flex;
+  height: 38px !important;
+  overflow-y: scroll !important;
+  overflow-x: hidden !important;
+  scrollbar-width: none; /* Firefox */
+  -ms-overflow-style: none; /* IE and Edge */
+}
+
+.Select__value-container:hover + .Select__indicators.Select__clear-indicator {
+  display: none !important;
+}
+
+.Select__value-container::-webkit-scrollbar {
+  display: none; /* Chrome, Safari, and Edge */
+}
+
+.Select__indicator.Select__clear-indicator{
+  display: none !important;
+}
+
+.Select__value-container:hover::-webkit-scrollbar {
+  display: block; /* Chrome, Safari, and Edge */
+}
+
+.Select__clear-indicator {
+  color: #999999 !important;
+  font-size: 24px !important;
+  padding: 0 !important;
+  position: absolute;
+  right: 22px;
+  top: 15px;
+}
+
+.chart_filter_box .horizontal-style .btn-primary:first-of-type {
+  height: 56px !important;
+  background-color: #3a5895 !important;
+  font-size: 16px !important;
+  font-weight: 500 !important;
+  line-height: 16px !important;
+  text-align: center !important;
+  border-radius: 4px !important;
+  position: relative !important;
+  color: transparent !important;
+  position: relative !important;
+  text-indent: -9999px;
+  line-height: 0;
+  width: 104px !important;
+  align-self: end !important;
+  margin-top: 0px !important;
+}
+
+.chart_filter_box .horizontal-style .btn-primary:first-of-type::before {
+  content: url(data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTYiIGhlaWdodD0iMTYiIHZpZXdCb3g9IjAgMCAxNiAxNiIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPHBhdGggZD0iTTEwLjMzMzMgOS4zMzMzM0g5LjgwNjY3TDkuNjIgOS4xNTMzM0MxMC4yNzMzIDguMzkzMzMgMTAuNjY2NyA3LjQwNjY3IDEwLjY2NjcgNi4zMzMzM0MxMC42NjY3IDMuOTQgOC43MjY2NyAyIDYuMzMzMzMgMkMzLjk0IDIgMiAzLjk0IDIgNi4zMzMzM0MyIDguNzI2NjcgMy45NCAxMC42NjY3IDYuMzMzMzMgMTAuNjY2N0M3LjQwNjY3IDEwLjY2NjcgOC4zOTMzMyAxMC4yNzMzIDkuMTUzMzMgOS42Mkw5LjMzMzMzIDkuODA2NjdWMTAuMzMzM0wxMi42NjY3IDEzLjY2TDEzLjY2IDEyLjY2NjdMMTAuMzMzMyA5LjMzMzMzWk02LjMzMzMzIDkuMzMzMzNDNC42NzMzMyA5LjMzMzMzIDMuMzMzMzMgNy45OTMzMyAzLjMzMzMzIDYuMzMzMzNDMy4zMzMzMyA0LjY3MzMzIDQuNjczMzMgMy4zMzMzMyA2LjMzMzMzIDMuMzMzMzNDNy45OTMzMyAzLjMzMzMzIDkuMzMzMzMgNC42NzMzMyA5LjMzMzMzIDYuMzMzMzNDOS4zMzMzMyA3Ljk5MzMzIDcuOTkzMzMgOS4zMzMzMyA2LjMzMzMzIDkuMzMzMzNaIiBmaWxsPSJ3aGl0ZSIvPgo8L3N2Zz4K) !important;
+  position: absolute !important;
+  left: 8px;
+  text-indent: 0;
+  color: #ffffff;
+  text-transform: none !important;
+}
+
+.chart_filter_box .horizontal-style .btn-primary:first-of-type::after {
+  content: "Tìm kiếm";
+  position: absolute !important;
+  left: 30px;
+  text-indent: 0;
+  color: #ffffff;
+  text-transform: none !important;
+  font-size: 16px !important;
+  font-weight: 500 !important;
+  line-height: 16px !important;
+}
+
+.chart_filter_box .horizontal-style .btn-primary:last-of-type {
+  align-self: end;
+  margin: 0;
+  height: 56px;
+  width: 56px;
+  border: solid #3a5895 1px !important;
+  box-sizing: border-box;
+  background: #fff;
+}
+
+.chart_filter_box .horizontal-style .fa-sliders {
+  color: #3a5895 !important;
+}
+
+.chart_filter_box .horizontal-style .fa {
+  transition: all 0.3s ease-in-out !important;
+}
+
+.chart_filter_box .horizontal-style .fa-caret-up,
+.chart_filter_box .horizontal-style .fa-caret-down {
+  height: 24px !important;
+  width: 24px !important;
+  font-size: 16px !important;
+  font-weight: 500 !important;
+  line-height: 16px !important;
+  text-align: center !important;
+  position: relative !important;
+  color: transparent !important;
+  text-indent: -9999px;
+  line-height: 0;
+}
+
+.chart_filter_box .horizontal-style .fa-caret-down::before {
+  content: url(data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMjQiIGhlaWdodD0iMjQiIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPHBhdGggZD0iTTcgOUwxMiAxNEwxNyA5IiBzdHJva2U9IiM5OTk5OTkiIHN0cm9rZS13aWR0aD0iMS41IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz4KPC9zdmc+Cg==) !important;
+  position: absolute !important;
+  text-indent: 0;
+  left: 0;
+  text-transform: none !important;
+}
+.chart_filter_box .horizontal-style .fa-caret-up::before {
+  content: url(data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMjQiIGhlaWdodD0iMjQiIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPHBhdGggZD0iTTcgOUwxMiAxNEwxNyA5IiBzdHJva2U9IiM5OTk5OTkiIHN0cm9rZS13aWR0aD0iMS41IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz4KPC9zdmc+Cg==) !important;
+  position: absolute !important;
+  transform: rotate(180deg);
+  text-indent: 0;
+  left: 0;
+  top: -4px;
+  text-transform: none !important;
+}
+
+.row-filter-minmax {
+  gap: 6px !important;
+}
+
+.row-filter-minmax > .Select__value-container {
+  overflow: hidden !important;
+}
+
+.dashboard-component-chart-holder:not(.filter_box) {
+  border: 0px solid #e0e0e0 !important;
+  border-radius: 8px !important;
+  padding-left: 15px !important;
+  padding-right: 15x !important;
+  padding-top: 8px !important;
+}
+.dashboard-component-chart-holder:has(.filter_box) {
+  border: none !important;
+  padding-left: 0px !important;
+  padding-right: 0px !important;
+  padding-top: 0px !important;
+  align-content: center;
+  justify-content: center;
+}
+
+.bct__divider {
+  width: 1px;
+  height: 100%;
+}
+
+.bct__dash-chart--title {
+  font-weight: 500;
+  font-size: 20px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  text-align: center;
+  vertical-align: middle;
+}
+
+.resizable-container.no-children:has(.echarts_advance) {
+  width: calc(100% - 8px) !important;
+}
+
+.dashboard .chart-header > .header-controls {
+  top: 8px !important;
+  right: 12px !important;
+  z-index: 1000;
+}
+
+/* .filter-container .control-label, */
+.chart_filter_box .header-controls {
+  display: none !important;
+}
+/*=== tắt nền filter === */
+#dragdroppable-chart-8qrctf0gx9 #resizable {
+  box-shadow: none !important;
+}
+
+/*===== kết thúc phần tái sử dụng ====*/
+#dragdroppable-row-y_m4sqqrdg .header-title {
+  display: none !important;
+}
+#dragdroppable-row-ickdmw4tk .header-title {
+  display: none !important;
+}
+#dragdroppable-row-zgghmwpei .header-title {
+  display: none !important;
+}
+#dragdroppable-row-p4emmvzcn .header-title {
+  display: none !important;
+}

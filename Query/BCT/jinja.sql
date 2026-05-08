@@ -7,8 +7,7 @@
 
 WHERE 1=1 --điều kiện luôn đúng 
    {% if filter_values('prd_id') %}
-     AND LEFT(prd_id::text, 4)::numeric >= '{{ filter_values('prd_id')[0] }}'::numeric
-     AND LEFT(prd_id::text, 4)::numeric <= EXTRACT(YEAR FROM CURRENT_DATE)
+     AND LEFT(prd_id::text, 4)::numeric BETWEEN '{{ filter_values('prd_id')[0] }}'::numeric AND EXTRACT(YEAR FROM CURRENT_DATE)
    {% endif %}
   
  {% if filter_values('doanh_nghiep') and filter_values('doanh_nghiep')[0] != 'Cả nước' %}
@@ -136,13 +135,13 @@ WHERE LEFT(prd_id::TEXT, 4)::INT =
  {% elif filter_values('ky_bao_cao')[0] == 'Báo cáo tháng 12' %}
      AND time_type = 2 AND SUBSTRING(prd_id::TEXT, 5, 2)::NUMERIC = 12
  {% elif filter_values('ky_bao_cao')[0] == 'Quý I' %}
-     AND time_type = 2 AND SUBSTRING(prd_id::TEXT, 5, 2)::NUMERIC IN (1,2,3)
+     AND time_type = 2 AND SUBSTRING(prd_id::TEXT, 5, 2)::NUMERIC BETWEEN 1 AND 3
  {% elif filter_values('ky_bao_cao')[0] == 'Quý II' %}
-     AND time_type = 2 AND SUBSTRING(prd_id::TEXT, 5, 2)::NUMERIC IN (4,5,6)
+     AND time_type = 2 AND SUBSTRING(prd_id::TEXT, 5, 2)::NUMERIC BETWEEN 4 AND 6
  {% elif filter_values('ky_bao_cao')[0] == 'Quý III' %}
-     AND time_type = 2 AND SUBSTRING(prd_id::TEXT, 5, 2)::NUMERIC IN (7,8,9)
+     AND time_type = 2 AND SUBSTRING(prd_id::TEXT, 5, 2)::NUMERIC BETWEEN 7 AND 9
  {% elif filter_values('ky_bao_cao')[0] == 'Quý IV' %}
-     AND time_type = 2 AND SUBSTRING(prd_id::TEXT, 5, 2)::NUMERIC IN (10,11,12)
+     AND time_type = 2 AND SUBSTRING(prd_id::TEXT, 5, 2)::NUMERIC BETWEEN 10 AND 12
 
  {% endif %}
 {% else %}
